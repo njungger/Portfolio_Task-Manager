@@ -36,8 +36,6 @@ Pemisahan ini membuat frontend dan backend dapat dikembangkan secara terpisah. F
 
 ### Preview aplikasi
 
-Bagian ini cocok untuk menampilkan satu screenshot utama yang memberi gambaran paling jelas tentang aplikasi, misalnya halaman daftar project setelah pengguna berhasil login.
-
 ![Halaman daftar project Task Manager](docs/screenshots/projects.png)
 
 ## Fitur
@@ -95,8 +93,6 @@ Kategori pada implementasi backend bersifat global dan digunakan bersama oleh se
 
 Backend menyediakan endpoint untuk menambahkan komentar pada task dan menghapus komentar. Penambahan komentar dibatasi pada pengguna yang berhak melihat task, sedangkan penghapusan komentar hanya dapat dilakukan oleh penulis komentar.
 
-> **Catatan:** Pada frontend yang disertakan dalam arsip, belum ditemukan halaman atau komponen antarmuka komentar. Fitur komentar tersedia pada API backend, tetapi belum tampak terintegrasi ke antarmuka React.
-
 ### Antarmuka pengguna
 
 - Navigasi antara halaman Project dan Kategori.
@@ -122,8 +118,6 @@ Teknologi yang dapat dikenali dari source code:
 | Vite | Tooling frontend yang digunakan melalui `import.meta.env` |
 | Tailwind CSS | Styling antarmuka melalui directive `@import "tailwindcss"` |
 | JavaScript (ES Modules) | Bahasa pemrograman frontend |
-
-Versi Laravel, PHP, React, Vite, dan package lainnya **belum dapat dipastikan dari arsip yang tersedia**, karena `composer.json`, `package.json`, dan lockfile tidak disertakan.
 
 ## Arsitektur Aplikasi
 
@@ -311,8 +305,6 @@ Laravel+React_Task-manager/
         └── main.jsx
 ```
 
-Struktur di atas merangkum file aplikasi yang terdapat pada arsip. Beberapa file konfigurasi standar Laravel/Vite dan manifest dependency tidak disertakan.
-
 ## API Endpoint
 
 Semua endpoint pada `routes/api.php` otomatis memiliki prefix `/api`.
@@ -420,11 +412,7 @@ Siapkan perangkat pengembangan berikut:
 - npm atau package manager lain yang sesuai dengan manifest project.
 - Browser modern.
 
-> Versi minimum dan versi dependency yang tepat perlu ditentukan dari `composer.json` dan `package.json`. Kedua file tersebut tidak terdapat pada ZIP yang diperiksa.
-
 ## Konfigurasi dan Menjalankan Project
-
-Project di dalam arsip belum menyertakan manifest dependency (`composer.json`, `package.json`) maupun lockfile. Karena itu, langkah berikut menjelaskan konfigurasi yang diperlukan, tetapi instalasi dependency belum dapat dilakukan secara andal hanya dari arsip ini. Lengkapi file manifest dari project sumber sebelum menjalankan perintah instalasi.
 
 ### 1. Backend Laravel
 
