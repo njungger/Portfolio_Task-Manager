@@ -37,7 +37,6 @@ Pemisahan ini membuat frontend dan backend dapat dikembangkan secara terpisah. F
 ### Preview aplikasi
 
 ![Halaman daftar project Task Manager](docs/screenshots/projects.png)
-
 ## Fitur
 
 ### Autentikasi dan akun pengguna
