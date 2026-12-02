@@ -395,23 +395,6 @@ Status HTTP yang umum digunakan:
 - `404` — resource tidak ditemukan.
 - `422` — validasi input gagal.
 
-## Persyaratan
-
-Siapkan perangkat pengembangan berikut:
-
-### Backend
-
-- PHP dengan versi yang kompatibel dengan versi Laravel yang digunakan.
-- Composer.
-- Database yang didukung konfigurasi Laravel (arsip menyertakan file SQLite).
-- Ekstensi PHP yang dibutuhkan oleh Laravel dan driver database pilihan.
-
-### Frontend
-
-- Node.js.
-- npm atau package manager lain yang sesuai dengan manifest project.
-- Browser modern.
-
 ## Konfigurasi dan Menjalankan Project
 
 ### 1. Backend Laravel
