@@ -38,7 +38,7 @@ Pemisahan ini membuat frontend dan backend dapat dikembangkan secara terpisah. F
 
 Bagian ini cocok untuk menampilkan satu screenshot utama yang memberi gambaran paling jelas tentang aplikasi, misalnya halaman daftar project setelah pengguna berhasil login.
 
-[Halaman daftar project Task Manager](docs/screenshots/projects.png)
+![Halaman daftar project Task Manager](docs/screenshots/projects.png)
 
 ## Fitur
 
@@ -50,7 +50,7 @@ Bagian ini cocok untuk menampilkan satu screenshot utama yang memberi gambaran p
 - Autentikasi API menggunakan Laravel Sanctum Personal Access Token.
 - Halaman aplikasi selain login dan registrasi dilindungi oleh pemeriksaan status login di frontend.
 
-[Halaman login dan registrasi](docs/screenshots/auth.png)
+![Halaman login dan registrasi](docs/screenshots/auth.png)
 
 ### Pengelolaan project
 
@@ -61,7 +61,7 @@ Bagian ini cocok untuk menampilkan satu screenshot utama yang memberi gambaran p
 - Melihat jumlah task pada setiap project.
 - Membuka halaman detail project untuk mengelola task di dalamnya.
 
-[Halaman daftar project](docs/screenshots/projects.png)
+![Halaman daftar project](docs/screenshots/projects.png)
 
 ### Pengelolaan task
 
@@ -76,7 +76,7 @@ Bagian ini cocok untuk menampilkan satu screenshot utama yang memberi gambaran p
   - `done` — Selesai.
 - Mendukung tenggat waktu (`due_date`).
 
-[Halaman detail project dan daftar task](docs/screenshots/project-detail.png)
+![Halaman detail project dan daftar task](docs/screenshots/project-detail.png)
 
 ### Pengelolaan kategori
 
@@ -89,7 +89,7 @@ Bagian ini cocok untuk menampilkan satu screenshot utama yang memberi gambaran p
 
 Kategori pada implementasi backend bersifat global dan digunakan bersama oleh seluruh pengguna yang login, bukan dimiliki secara individual oleh pengguna.
 
-[Halaman pengelolaan kategori](docs/screenshots/categories.png)
+![Halaman pengelolaan kategori](docs/screenshots/categories.png)
 
 ### Komentar task (backend API)
 
