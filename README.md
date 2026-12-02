@@ -104,7 +104,7 @@ Backend menyediakan endpoint untuk menambahkan komentar pada task dan menghapus 
 
 ## Teknologi
 
-Teknologi yang dapat dikenali dari source code:
+Teknologi yang digunakan:
 
 | Teknologi | Penggunaan |
 | --- | --- |
